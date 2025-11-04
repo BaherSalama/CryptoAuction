@@ -6,18 +6,19 @@ import { useState } from 'react'
 
 export function AuctionUiButtonInitialize({ account }: { account: UiWalletAccount }) {
   const mutationInitialize = useAuctionInitializeMutation({ account })
-  const [sname,name] = useState("");
+  const [sname, name] = useState("");
   return (
     <Button onClick={() => {
       const name = window.prompt('Set Item Name', sname ?? '')
-      if (!name || name.length==0) {
+      if (!name || name.length == 0) {
         return
       }
 
-      mutationInitialize.mutateAsync(name)
-
-    }}>
-      disabled={mutationInitialize.isPending}      Initialize Auction {mutationInitialize.isPending && '...'}
+      return mutationInitialize.mutateAsync(name)
+    }}
+      disabled={mutationInitialize.isPending}
+    >
+      Start An Auction
     </Button>
   )
 }

@@ -2,3 +2,4 @@ anchor/.anchor
 anchor/target
 node_modules
 target
+.next

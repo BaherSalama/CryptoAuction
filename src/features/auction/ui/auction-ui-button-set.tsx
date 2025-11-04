@@ -19,7 +19,7 @@ export function AuctionUiButtonSet({ account, auction }: { account: UiWalletAcco
       }}
       disabled={setMutation.isPending}
     >
-      Set
+      Place A Bid
     </Button>
   )
 }

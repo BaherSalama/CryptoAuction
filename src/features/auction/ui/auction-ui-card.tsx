@@ -18,8 +18,8 @@ export function AuctionUiCard({ account, auction }: { account: UiWalletAccount; 
       </CardHeader>
       <CardContent>
         <div className="flex gap-4 justify-evenly">
-          <AuctionUiButtonSet account={account} auction={auction} />
-          <AuctionUiButtonClose account={account} auction={auction} />
+          {auction.data.itemOwner == account.address ? "" : <AuctionUiButtonSet account={account} auction={auction} />}
+          {auction.data.itemOwner == account.address ? <AuctionUiButtonClose account={account} auction={auction} /> : ""}
         </div>
       </CardContent>
     </Card>
