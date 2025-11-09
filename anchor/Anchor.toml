@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-auction = "9sbtwxxsZc3P1HsyqPzyhyBqkJ1ZGZffaCoX2pr4PL2W"
+auction = "AqPNtQ7K3VH1vhRrPSg9LrePf5oQvwNDWNtjXuV35tpd"
 
 [registry]
 url = "https://api.apr.dev"

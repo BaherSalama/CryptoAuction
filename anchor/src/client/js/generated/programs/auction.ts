@@ -20,7 +20,7 @@ import {
 } from '../instructions';
 
 export const AUCTION_PROGRAM_ADDRESS =
-  '9sbtwxxsZc3P1HsyqPzyhyBqkJ1ZGZffaCoX2pr4PL2W' as Address<'9sbtwxxsZc3P1HsyqPzyhyBqkJ1ZGZffaCoX2pr4PL2W'>;
+  'AqPNtQ7K3VH1vhRrPSg9LrePf5oQvwNDWNtjXuV35tpd' as Address<'AqPNtQ7K3VH1vhRrPSg9LrePf5oQvwNDWNtjXuV35tpd'>;
 
 export enum AuctionAccount {
   Auction,
@@ -95,7 +95,7 @@ export function identifyAuctionInstruction(
 }
 
 export type ParsedAuctionInstruction<
-  TProgram extends string = '9sbtwxxsZc3P1HsyqPzyhyBqkJ1ZGZffaCoX2pr4PL2W',
+  TProgram extends string = 'AqPNtQ7K3VH1vhRrPSg9LrePf5oQvwNDWNtjXuV35tpd',
 > =
   | ({
       instructionType: AuctionInstruction.Close;
